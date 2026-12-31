@@ -132,3 +132,62 @@ Tests cover geodesy, waypoint flight, sensor anomalies, return-to-home failsafes
 - Demo data is synthetic and labeled in the UI, API, and simulator output.
 - Triage is decision support, not flight authorization.
 - Do not attach this MVP to a real aircraft without a proper autopilot, failsafes, and legal operating authority.
+
+---
+
+## Portfolio summary
+
+**AEGIS Sensor & Microgrid Sandbox** is listed on [charlenecordero.com/portfolio](https://charlenecordero.com/portfolio) under **Robotics & IoT**.
+
+Drop virtual solar, soil, rain, and air sensors on a map, then simulate a storm or drought.
+
+- **Portfolio status:** Concept
+- **Live demo:** None published yet
+- **Portfolio tags:** Sensors, Microgrid, Simulation
+- **Note:** The portfolio lists this project as a concept. Any code in this repository is an early prototype or related groundwork, not a finished product.
+
+## Features
+
+- Sensor and vehicle simulation
+- Synthetic scenarios
+- AI mission triage
+- Dashboard and ESP32 firmware example
+
+## Tech stack
+
+- Sensors
+- Microgrid
+- Simulation
+
+## Usage
+
+1. Start the backend and simulator.
+2. Open the dashboard and run a scenario.
+
+## Project structure
+
+Top-level files and folders:
+
+```
+.env.example
+.gitignore
+Makefile
+README.md
+backend/
+dashboard/
+firmware/
+pytest.ini
+requirements.txt
+scripts/
+simulator/
+tests/
+```
+
+## Roadmap
+
+- Place virtual solar, soil, rain, and air sensors on a map and simulate storms or droughts, as described on the portfolio
+- Public demo deployment
+
+## License
+
+No license file is included yet. Until one is added, all rights are reserved by the author. Ask before reusing the code or content.
